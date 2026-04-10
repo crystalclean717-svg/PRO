@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Реквизиты — Crystal Clean</title>
+    <style>
+      body {
+        margin: 0;
+        font-family:
+          "Manrope",
+          system-ui,
+          -apple-system,
+          Segoe UI,
+          Roboto,
+          Ubuntu,
+          "Helvetica Neue",
+          Arial;
+        background: #0b0f14;
+        color: #ebf0f4;
+        line-height: 1.6;
+      }
+      .wrap {
+        width: min(900px, 92vw);
+        margin: 40px auto;
+      }
+      .paper {
+        background: #0f1621;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
+        padding: 26px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      }
+      h1 {
+        margin: 0 0 10px;
+      }
+      .muted {
+        color: #91a3b0;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px 18px;
+      }
+      .field {
+        padding: 10px 12px;
+        background: #0b1119;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+      }
+      .key {
+        color: #91a3b0;
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      @media (max-width: 700px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="paper">
+        <h1>Реквизиты</h1>
+        <div class="grid" style="margin-top: 14px">
+          <div class="field">
+            <div class="key">Юридическое лицо / ИП</div>
+            <div>
+              <strong>Горборуков В.В.</strong>
+            </div>
+          </div>
+          <div class="field">
+            <div class="key">ИНН</div>
+            <div><strong>623013086017</strong></div>
+          </div>
+          <div class="field">
+            <div class="key">ОГРНИП</div>
+            <div><strong>326620000010548</strong></div>
+          </div>
+          <div class="field">
+            <div class="key">КПП</div>
+            <div><strong>—</strong></div>
+          </div>
+          <div class="field">
+            <div class="key">Банк</div>
+            <div><strong>АО "АЛЬФА-БАНК"</strong></div>
+          </div>
+          <div class="field">
+            <div class="key">ИНН Банка</div>
+            <div><strong>9703077050</strong></div>
+          </div>
+          <div class="field">
+            <div class="key">БИК</div>
+            <div><strong>044525068</strong></div>
+          </div>
+          <div class="field">
+            <div class="key">Расчётный счёт</div>
+            <div><strong>40802810302530011544</strong></div>
+          </div>
+          <div class="field">
+            <div class="key">Корр. счёт</div>
+            <div><strong>30101810200000000593</strong></div>
+          </div>
+          <div class="field" style="grid-column: 1/-1">
+            <div class="key">Юридический адрес банка</div>
+            <div>
+              <strong
+                >РФ, 123112, г. Москва, вн.тер.г. Муниципальный Округ
+                Пресненский, Пресненская наб., дом 10, этаж 19</strong
+              >
+            </div>
+          </div>
+          <div class="field">
+            <div class="key">Телефон</div>
+            <div><a href="tel:+79105039504">+7 910 503-95-04</a></div>
+          </div>
+          <div class="field">
+            <div class="key">Email</div>
+            <div>
+              <a href="mailto:CrystalClean@gmail.com">CrystalClean@gmail.com</a>
+            </div>
+          </div>
+          <div class="field">
+            <div class="key">Telegram</div>
+            <div><a href="https://t.me/CrystalClean77">@CrystalClean77</a></div>
+          </div>
+        </div>
+        <p class="muted" style="margin-top: 16px">
+          Для печати сохраните страницу в PDF.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
